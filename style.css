@@ -1,27 +1,38 @@
-/* #allofus site — style.css — v1.0.0 — 05/12/2026 */
+/* #allofus site — style.css — v2.0.0 — 05/12/2026 */
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#eaf2ff;background:#0b1626}
-a{color:#7cc4ff}
-.bg{background:radial-gradient(1200px 600px at 20% -10%,#1d5a8a55,transparent),radial-gradient(900px 500px at 100% 10%,#2e8b5755,transparent),#0b1626}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1100px;margin:0 auto}
-.logo{font-weight:800;font-size:22px;letter-spacing:.3px;color:#fff;text-decoration:none}.logo span{color:#ffb84d}
-nav{display:flex;gap:16px;align-items:center}nav a{color:#cfe3ff;text-decoration:none;font-weight:600}
-.lang{background:#16304d;color:#fff;border:0;border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
-.hero{text-align:center;padding:50px 22px 30px;max-width:800px;margin:0 auto}
-.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.1;margin:0 0 14px}.hero h1 span{color:#ffb84d}
-.hero p{font-size:18px;color:#b9cde6;margin:0 auto;max-width:600px}
-main{max-width:1100px;margin:0 auto;padding:10px 22px 40px}
-.game{background:#10233a;border:1px solid #1e3a5a;border-radius:24px;overflow:hidden;margin:34px 0;box-shadow:0 10px 40px #0006}
-.game>img.ban{width:100%;display:block}
-.in{padding:22px 26px 28px}
-.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.top img{width:72px;height:72px;border-radius:18px}
-.top h2{margin:0;font-size:28px}.top small{display:block;color:#9fb8d6}
-.shots{display:flex;gap:12px;overflow-x:auto;padding:18px 0 6px;scroll-snap-type:x mandatory}
-.shots img{height:360px;width:auto;border-radius:16px;scroll-snap-align:start;flex:none;border:1px solid #2a4a70}
-.badge{display:inline-block;background:#ffb84d;color:#1a1200;font-weight:800;border-radius:12px;padding:8px 16px;margin-top:6px}
-ul.f{padding-left:20px;color:#cfe0f5}
-.about{background:#10233a;border:1px solid #1e3a5a;border-radius:24px;padding:26px;margin:34px 0}
-footer{text-align:center;color:#8aa4c4;padding:30px 22px 50px;font-size:14px}
-.doc{max-width:760px;margin:0 auto;padding:10px 22px 40px}.doc h1{font-size:30px}.doc h2{font-size:20px;margin-top:28px}
-body [lang=ro]{display:none}html.ro body [lang=ro]{display:revert}html.ro body [lang=en]{display:none}
+body{margin:0;font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#eef0ff;background:#0d1030;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 600px at 10% -5%,#5b3fd455,transparent),radial-gradient(800px 600px at 100% 20%,#f2b84b22,transparent),radial-gradient(700px 500px at 50% 100%,#3a8bff22,transparent),#0d1030}
+a{color:#ffd37a}
+header{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);background:#0d1030b8;border-bottom:1px solid #ffffff12}
+.hd{display:flex;align-items:center;gap:14px;max-width:1180px;margin:0 auto;padding:10px 22px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:21px;margin-right:auto}
+.logo img{width:40px;height:40px;border-radius:11px;box-shadow:0 0 0 1px #ffffff22,0 4px 14px #0008}
+nav{display:flex;gap:6px;align-items:center}
+nav a{color:#d9ddff;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:10px}nav a:hover{background:#ffffff12}
+select{background:#1b1f55;color:#fff;border:1px solid #ffffff22;border-radius:10px;padding:8px 10px;font:600 14px inherit;cursor:pointer}
+.hero{max-width:1180px;margin:0 auto;padding:30px 22px 10px;text-align:center}
+.cover{width:100%;border-radius:28px;display:block;box-shadow:0 30px 80px #000a,0 0 0 1px #ffffff1a}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.1;margin:34px 0 12px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#ffd37a,#ff8f6b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;color:#b9bff0;max-width:680px;margin:0 auto}
+main{max-width:1180px;margin:0 auto;padding:30px 22px}
+.game{--a:#7c5cff;display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;margin:46px 0;padding:34px;border-radius:32px;background:linear-gradient(145deg,#ffffff0d,#ffffff05);border:1px solid #ffffff17;box-shadow:0 20px 60px #0006;position:relative;overflow:hidden}
+.game:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--a);filter:blur(120px);opacity:.28;right:-80px;top:-120px;pointer-events:none}
+.game.alt{grid-template-columns:1.15fr 1fr}.game.alt .info{order:2}
+.info{position:relative}
+.ic{width:104px;height:104px;border-radius:26px;box-shadow:0 10px 30px #0009,0 0 0 1px #ffffff26}
+.info h2{font-size:38px;margin:16px 0 4px;letter-spacing:-.5px}
+.tag{color:var(--a);filter:brightness(1.5);font-weight:800;font-size:18px;margin:0 0 10px}
+.info p{color:#c9cef5;margin:0 0 14px}
+ul.f{list-style:none;padding:0;margin:0 0 20px}ul.f li{padding:6px 0 6px 30px;position:relative;color:#e2e5ff}
+ul.f li:before{content:"";position:absolute;left:4px;top:13px;width:12px;height:12px;border-radius:4px;background:var(--a);box-shadow:0 0 12px var(--a)}
+.badge{display:inline-block;background:linear-gradient(135deg,#ffd37a,#ff9d5c);color:#2a1700;font-weight:800;border-radius:14px;padding:11px 20px;box-shadow:0 8px 24px #ff9d5c44}
+.ph{position:relative;display:flex;justify-content:center;gap:2.4%;align-items:center}
+.ph img{width:31%;border-radius:20px;border:4px solid #05060f;box-shadow:0 18px 40px #000a,0 0 0 1px #ffffff22;background:#05060f}
+.ph img:nth-child(2){transform:translateY(-4%) scale(1.06);z-index:2}
+.about{margin:50px 0;padding:36px;border-radius:32px;background:linear-gradient(145deg,#ffffff0d,#ffffff05);border:1px solid #ffffff17;text-align:center}
+.about h2{margin:0 0 10px;font-size:30px}.about p{max-width:720px;margin:0 auto;color:#c9cef5}
+.about a.mail{display:inline-block;margin-top:14px;font-weight:700;font-size:18px}
+footer{text-align:center;color:#8f96d6;padding:30px 22px 56px;font-size:14px}
+.doc{max-width:780px;margin:0 auto;padding:30px 22px 40px}.doc h1{font-size:34px}.doc h2{font-size:20px;margin-top:30px;color:#ffd37a}.doc p{color:#d5d9fb}
+@media(max-width:860px){.game,.game.alt{grid-template-columns:1fr;padding:24px}.game.alt .info{order:0}.info h2{font-size:32px}.hd{padding:8px 14px}nav a.hide{display:none}.ph img{border-width:3px;border-radius:14px}}
