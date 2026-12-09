@@ -1,4 +1,4 @@
-/* #allofus site — style.css — v2.1.0 — 09/12/2026 — titluri de categorie (Jocuri / Aplicații) */
+/* #allofus site — style.css — v2.2.0 — 09/12/2026 — titluri de categorie; .only-it = vizibil doar când limba e italiana */
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#eef0ff;background:#0d1030;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 600px at 10% -5%,#5b3fd455,transparent),radial-gradient(800px 600px at 100% 20%,#f2b84b22,transparent),radial-gradient(700px 500px at 50% 100%,#3a8bff22,transparent),#0d1030}
@@ -37,3 +37,5 @@ ul.f li:before{content:"";position:absolute;left:4px;top:13px;width:12px;height:
 footer{text-align:center;color:#8f96d6;padding:30px 22px 56px;font-size:14px}
 .doc{max-width:780px;margin:0 auto;padding:30px 22px 40px}.doc h1{font-size:34px}.doc h2{font-size:20px;margin-top:30px;color:#ffd37a}.doc p{color:#d5d9fb}
 @media(max-width:860px){.game,.game.alt{grid-template-columns:1fr;padding:24px}.game.alt .info{order:0}.info h2{font-size:32px}.hd{padding:8px 14px}nav a.hide{display:none}.ph img{border-width:3px;border-radius:14px}}
+
+html:not([lang=it]) .only-it{display:none!important}
